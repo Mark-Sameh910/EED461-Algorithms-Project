@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# C / C++
+*.o
+*.obj
+*.exe
+*.out
+build/
+cmake-build-*/
+
+# Java
+*.class
+*.jar
+
+# Node
+node_modules/
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+
+# OS & Secrets
+.DS_Store
+Thumbs.db
+.env
