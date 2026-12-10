@@ -1,0 +1,9 @@
+# EED461 Task 1 - Coin Removal
+# Format: <n> <COINS> # <expected possible>; <expected zero-based removal order>
+
+5 THHTH     # true; [1, 0, 4, 3, 2] (video case 1)
+6 THHTHH    # false; [] (video case 2)
+3 HHH       # true; [0, 2, 1] (all heads)
+4 TTTH      # true; [3, 2, 1, 0] (leftward cascade)
+4 TTTT      # false; [] (no legal move)
+9 THTHHTHTH # true; [1, 0, 2, 4, 3, 5, 8, 7, 6] (multiple cascades)
