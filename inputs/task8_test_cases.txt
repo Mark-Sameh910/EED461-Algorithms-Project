@@ -1,0 +1,10 @@
+# EED461 Task 8 - Colored Tromino Tiling (Divide and Conquer)
+# Format: <n> <missingRow> <missingCol>  # <description>
+# Constraints: n > 1 (board size 2^n x 2^n), 0 <= missingRow, missingCol < 2^n
+
+2 0 0   # 4x4 board, top-left corner missing (matches project brief figure; 5 tiles)
+2 1 2   # 4x4 board, inner center square missing (5 tiles)
+3 2 5   # 8x8 board, interior square in top-right quadrant (21 tiles)
+3 7 7   # 8x8 board, bottom-right corner missing (21 tiles)
+4 6 10  # 16x16 board, interior square (85 tiles)
+5 13 19 # 32x32 board, scalability test (341 tiles)
