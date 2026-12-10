@@ -1,0 +1,30 @@
+# EED461 - Task 2: Domino Tiling (Brute Force)
+# Test Inputs File
+#
+# Input Format per test case:
+#   n r1 c1 r2 c2
+# Where:
+#   n        : Board dimension (2 <= n <= 8)
+#   (r1, c1) : 0-based coordinates of first missing square
+#   (r2, c2) : 0-based coordinates of second missing square
+# ------------------------------------------------------------------
+
+# Test Case 1: Smallest valid board
+# Expected: Possible = true (Total dominoes: 1)
+2 0 0 0 1
+
+# Test Case 2: Medium board (triggers backtracking at cell (2,0))
+# Expected: Possible = true (Total dominoes: 7)
+4 1 0 3 1
+
+# Test Case 3: Maximum valid board (opposite-color missing squares)
+# Expected: Possible = true (Total dominoes: 31)
+8 0 0 7 6
+
+# Test Case 4: Invalid case - odd board size (n^2 - 2 = 23 remaining squares)
+# Expected: Possible = false
+5 0 0 0 1
+
+# Test Case 5: Invalid case - opposite corners have the same color
+# Expected: Possible = false
+8 0 0 7 7
