@@ -1,0 +1,30 @@
+# Task 5 - King Arthur's Round Table Test Cases
+
+# Format:
+# Line 1: n (number of knights, n > 2)
+# Next n lines: n x n friendship matrix (0 or 1 separated by spaces)
+
+# Test Case 1 : a knight with only 1 friend
+ 4
+ 0 1 1 0
+ 1 0 1 0
+ 1 1 0 1
+ 0 0 1 0
+# Expected Output: No valid seating exists 
+
+# Test Case 2
+4
+0 0 1 1
+0 0 1 1
+1 1 0 0
+1 1 0 0
+# Expected Output: 0 -> 3 -> 1 -> 2 -> 0
+
+# Test Case 3 : friends are not mutual
+5
+0 1 1 0 1
+1 0 1 1 0
+1 0 0 1 1
+1 1 1 0 1
+1 0 1 1 0
+# Expected Output: No valid seating exists
