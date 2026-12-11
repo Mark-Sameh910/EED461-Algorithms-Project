@@ -1,0 +1,8 @@
+# EED461 Task 4 - Point Coloring (Iterative Improvement)
+# Format: <n> | (x1,y1) (x2,y2) ... # <case description>
+
+12 | (0,3) (1,3) (2,3) (4,3) (5,3) (0,2) (1,2) (2,2) (3,2) (1,1) (3,1) (5,1) # Irregular 4x6 grid (mixed even and odd line counts)
+9  | (0,0) (1,0) (2,0) (0,1) (1,1) (2,1) (0,2) (1,2) (2,2) # Full 3x3 grid (all lines have odd degree 3)
+6  | (0,2) (1,2) (2,2) (3,2) (4,2) (5,2) # Collinear horizontal line (all 6 points on y = 2)
+10 | (0,0) (0,1) (1,0) (1,1) (3,0) (3,1) (3,2) (4,0) (5,0) (-2,-3) # 2x2 cycle + L-shape + isolated negative point
+16 | (0,0) (1,0) (2,0) (3,0) (0,1) (1,1) (2,1) (3,1) (0,2) (1,2) (2,2) (3,2) (0,3) (1,3) (2,3) (3,3) # Full 4x4 grid (all lines have even degree 4)
