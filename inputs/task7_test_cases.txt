@@ -1,0 +1,9 @@
+# EED461 Task 7 - Poisoned Wine
+# Format: <testers> <poisoned barrel>   # expected result
+# Type the number of testers, then the barrel to try; enter 0 to stop.
+
+10 637   # possible, one tasting day (2^10 = 1024 >= 1000), decoded 637
+8 637    # possible, two tasting days (3^8 = 6561 >= 1000), decoded 637
+4 637    # possible, five tasting days (6^4 = 1296 >= 1000), decoded 637
+3        # impossible (6^3 = 216 < 1000)
+0
