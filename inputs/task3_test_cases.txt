@@ -1,0 +1,10 @@
+# EED461 Task 3 - Security Switches
+# Format: <n>   # what the test shows
+# Type each n at the prompt; enter 0 to stop.
+
+1    # single switch: 1 move
+3    # state printed after each move
+4    # state printed after each move
+5    # state printed after each move
+10   # larger case, move count checked against BFS
+0
